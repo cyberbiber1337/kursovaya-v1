@@ -109,4 +109,6 @@ Flyway создаст таблицы при первом запуске. Инт�
 py .\\verification\\smoke.py
 
 ```
-
+Для запуска через скрипт
+Unblock-File .\Start-SpaSalon.ps1
+powershell -NoProfile -ExecutionPolicy RemoteSigned -File .\Start-SpaSalon.ps1 -Database spa_salon_test
